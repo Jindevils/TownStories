@@ -117,11 +117,9 @@ E também mexe na cidade: tem prefeito eleito, conta de luz atrasada, ônibus co
 
 ![A rua](docs/rua.png)
 
-### Atualização pelo próprio jogo
+### Aviso de versão nova
 
-Quando sai versão nova, o jogo avisa. Em **Manual › Encomendas** você manda entregar, continua jogando, e a troca acontece quando você fecha o jogo. Nada é baixado sem o seu clique, os arquivos são conferidos antes de entrar e a versão anterior fica guardada, caso você queira voltar.
-
-![Encomendas](docs/encomendas.png)
+Quando sai versão nova, o jogo avisa. Em **Manual › Encomendas** você vê o que mudou e abre a página para baixar. Depois é só trocar os dois arquivos com o jogo fechado.
 
 ### E mais
 
