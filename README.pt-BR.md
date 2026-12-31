@@ -13,97 +13,125 @@
   🇺🇸 <a href="README.md">English</a> · 🇧🇷 <b>Português</b>
 </p>
 
-> **Baixar:** [versão mais nova](https://github.com/Jindevils/TownChronicles/releases/latest) (0.38.1): o launcher, ou os dois arquivos para instalar à mão.
-> Antes se chamava **Town Chronicles** e, antes disso, **Sim Tracker**.
+> **Baixar:** [versão mais nova](https://github.com/Jindevils/TownStories/releases/latest) (dois arquivos: `TownStories.package` e `TownStories.asi`).
+> Já tem o mod? A partir da 0.43.341, o próprio jogo avisa quando sai versão nova e troca os arquivos para você.
 
 ## O que é
 
-A cidade vive sozinha: os sims namoram, casam, se mudam, trocam de emprego, têm filhos e morrem enquanto você está ocupado com outra família. O **Town Stories** registra tudo com a data e a hora do jogo e mostra num painel próprio, no visual da interface do The Sims 3 e com a moldura do celular do seu sim. Ele funciona com o que faz a sua cidade andar: a progressão da história do próprio jogo (a opção "Progressão da História" nas opções do jogo) ou o mod StoryProgression do NRaas. Abre por um atalho de teclado, sem sair do jogo, e ainda traz coisas novas para fazer na cidade: prefeito e eleições, boatos, um aplicativo de namoro, aulas de habilidades e a loteria.
+A cidade vive sozinha: os sims namoram, casam, se mudam, trocam de emprego, têm filhos e morrem enquanto você está ocupado com outra família. O **Town Stories** anota tudo com a data e a hora do jogo e conta para você num painel próprio, com a cara do The Sims 3.
 
-![Novidades da cidade](docs/cidade.png)
+E também mexe na cidade: tem prefeito eleito, conta de luz atrasada, ônibus com motorista, vizinho com opinião, boato correndo solto e um carro do ovo que ninguém consegue ignorar. O que não for do seu gosto, você desliga.
+
+![A cidade](docs/cidade.png)
 
 ## O que ele faz
 
-**Novidades da cidade**
-- Escolha quais sims acompanhar, de qualquer família da cidade, ou acompanhe um lar inteiro.
-- A cada hora do jogo o mod confere o que mudou e transforma em cartões: namoros, noivados, casamentos, términos, triângulos amorosos, gravidez, nascimentos (inclusive filho fora do casamento), adoções, empregos, promoções, demissões (com o motivo), aposentadoria, mudanças, viagens, mudança de fase, mortes (com a causa), habilidades no máximo, desafios de habilidade, traços novos, desejos de vida cumpridos, melhores amigos e inimigos.
-- Duas colunas lado a lado: os seus acompanhados e a cidade inteira. Acontecimentos ligados viram um cartão só (o casal que casou, os pais do bebê, a família que se mudou), e cada tipo tem várias frases para o texto não ficar repetitivo.
-- Filtros por tipo, período, fase da vida e grupo; lembretes ("me avise quando a família da Ágata tiver um bebê"); missões de história para cada sim; herdeiros sugeridos quando um acompanhado morre.
-- O painel aberto se atualiza sozinho quando algo acontece.
+### Notícias e gente
 
-**Jornal da cidade**
+**Novidades:** escolha quem acompanhar, de qualquer família, e receba um cartão a cada namoro, casamento, término, bebê, promoção, demissão, mudança ou despedida. De um lado, os seus acompanhados; do outro, a cidade inteira.
 
-Uma gazeta diária com a manchete do dia, os destaques da cidade e um obituário, escrita só com o que aconteceu de verdade.
+![Novidades](docs/noticias.png)
+
+**Jornal da cidade:** as mesmas notícias, com manchete, destaques e obituário. Só sai o que aconteceu de verdade. Na aba ao lado ficam os classificados, com vagas de emprego.
 
 ![Jornal da cidade](docs/jornal.png)
 
-**Minha família**
-- A família que você está jogando, com a ficha de cada sim: fase da vida, trabalho, endereço, bio, traços, gostos, signo e as pessoas importantes.
-- **Segredos:** traços e gostos ficam escondidos até a sua família descobrir no jogo.
-- Álbum de memórias (os grandes momentos do sim e da família, com as molduras de humor do jogo), um diário que você mesmo escreve, vida amorosa, missões, cofrinho com para onde foi o dinheiro, diário de habilidades com os desafios do próprio jogo e conquistas.
-- Clique no endereço ou em **Ir até** e a câmera do jogo vai até a casa ou o sim.
-
-![Minha família](docs/minha-familia.png)
-
-**Moradores**
-
-Uma placa de boas-vindas com os números da cidade, as famílias como casas no mapa, as notícias da semana e sims que vale a pena acompanhar. Busca, filtros, favoritos e a ficha completa e a árvore da família de qualquer morador.
+**Moradores e Minha família:** a ficha de cada sim, a árvore da família, traços que só aparecem quando você os descobre, vida amorosa, missões, conquistas, diário e um álbum com as memórias da vida toda.
 
 ![Moradores](docs/moradores.png)
 
-**Prefeitura** 🏛️
-
-A cidade ganha um prefeito. Moradores da carreira política se candidatam com promessas de campanha; todos votam pela amizade, pelos traços e pelas promessas; a sua família vota pelo telefone, pelo correio ou no próprio painel.
-- Decretos e leis com efeito de verdade no jogo (impostos, festival no fim de semana, toque de recolher, auxílio-bebê, salário mínimo, posto de saúde, academia…) e plebiscitos.
-- Aprovação, abaixo-assinado e impeachment, escândalos, cofre da prefeitura, crises (greve, buracos, onda de calor, lixo espalhado pelo parque) e moradores batendo na porta do prefeito com pedidos.
-- Se alguém da sua família for eleito, você senta na cadeira: sanciona ou veta leis, responde aos pedidos, resolve as crises e se defende de um abaixo-assinado.
-
-![Prefeitura](docs/prefeitura.png)
-![Campanha](docs/campanha.png)
-
-**Fofocas e boatos**
-
-Espalhe um boato (verdadeiro ou falso) sobre alguém da cidade e veja se pega, se ninguém acredita ou se o tiro sai pela culatra. Pague para abafar um escândalo, receba uma ligação quando alguém espalhar um boato sobre a sua família e vá tirar satisfação. As fofocas do próprio jogo também aparecem.
+**Fofocas:** espalhe um boato, verdadeiro ou não, e veja se pega ou se volta para você. Dá para pagar para abafar, tirar satisfação e até ir parar na Justiça.
 
 ![Fofocas](docs/fofocas.png)
 
-**Sinder** ❤️
-
-Um aplicativo de namoro dentro do painel: escolha um sim solteiro, os traços e gostos que ele procura e veja os moradores e visitantes compatíveis. Os perfis podem **mentir** sobre traços que você ainda não descobriu. Dê like e os dois se conhecem; chame para sair e o pretendente liga para o seu sim.
+**Sinder** ❤️: um aplicativo de namoro com os solteiros da cidade. Os perfis podem mentir.
 
 ![Sinder](docs/sinder.png)
 
-**Escola de habilidades**
+### Casa e dinheiro
 
-Todas as aulas de habilidade da cidade num quadro só: matricule e o sim vai sozinho até o prédio; dá para repetir a aula até o nível 5, com desconto na aula do dia.
+**Contas:** luz, água, lixo, internet, TV e celular, cada uma no seu boleto. Não pagou, cortou.
 
-![Escola de habilidades](docs/escola.png)
+![Contas](docs/contas.png)
 
-**Loteria**
+**Banco:** uma conta para cada sim, caixa eletrônico na rua, poupança, cartão e empréstimos (do banco, do parente ou do agiota).
 
-Compre bilhetes para a família sem ir ao mercado (precisa da expansão No Futuro), com a chance de cada prêmio, os resultados e o mural dos ganhadores. Os moradores também jogam.
+![Caixa eletrônico](docs/atm.png)
 
-![Loteria](docs/loteria.png)
+**Mercado e geladeira:** faça a compra na banca ou peça a entrega, guarde tudo na geladeira e cozinhe com o que tiver. A comida estraga.
 
-**O celular**
+![Mercado](docs/mercado.png)
+![Geladeira](docs/geladeira.png)
 
-O painel vira o smartphone do seu sim, na capa que ele usa. Ele fica guardado na beira da tela, sobe quando o mouse passa por cima e vibra com a manchete quando chega novidade. Dentro dele há uma versão rápida de cada aba e os aplicativos do celular: ligar ou mandar mensagem para os contatos, serviços, câmera, capas.
+**Aluguel e imóveis:** more de aluguel, divida o prédio com um síndico, compre casas e prédios e descubra como é ter inquilino.
+
+![Negócios](docs/negocios.png)
+
+**Hóspedes:** parentes vêm passar uns dias. Alguns sabem a hora de ir embora.
+
+![Quarto de hóspedes](docs/hospedes.png)
+
+### A cidade
+
+**Prefeitura** 🏛️: eleição com campanha, debate e voto; decretos e leis com efeito de verdade no jogo, cofre, crises e abaixo-assinado. Alguém da sua família pode virar prefeito e descobrir que a parte difícil vem depois.
+
+![Prefeitura](docs/prefeitura.png)
+
+**Bairros:** cada rua tem classe, regras votadas pelos moradores e vizinhos para convencer.
+
+![Nossa rua](docs/bairro.png)
+
+**Na rua:** ônibus com linhas, pontos e passageiros; trânsito que dá a vez; aviões no céu; caminhão do lixo; crime e polícia; ambulância; noites mais cheias; encontros na calçada; o carro do ovo; e vizinhos que acordam com um plano.
+
+**Minimapa:** ruas, pontos de ônibus, lugares e conhecidos. Clique num lugar e escolha como ir.
+
+![Minimapa](docs/mapa.png)
+
+**Aulas:** todos os cursos da cidade num quadro só. Matricule, e o sim vai sozinho até o prédio.
+
+![Aulas](docs/escola.png)
+
+### Profissões novas
+
+**Simbora:** o carro de aplicativo da cidade. Peça uma corrida ou passe para o banco do motorista e viva disso.
 
 <p align="center">
-  <img src="docs/celular.png" width="280" alt="Celular">
+  <img src="docs/simbora.png" width="280" alt="Simbora">
 </p>
 
-**A barra no alto da tela**
+**Diarista:** pegue as chaves dos clientes, vá até a casa deles e limpe, enquanto a sua espera.
 
-Uma barra pequena no alto da tela do jogo, com uma bolinha para cada aba. Clique numa delas e a versão rápida da aba abre logo embaixo, sem abrir a janela do painel; o logo abre o painel completo. Pode ficar completa, só com o logo e o número de novidades, ou desligada, e o celular pode ficar escondido se você preferir só a barra.
+![Diarista](docs/diarista.png)
 
-**E mais**
-- Comparar dois sims lado a lado.
-- Exportar a história de um sim como um texto curto.
-- Humores novos com os ícones do próprio jogo, e os sons da interface do jogo.
-- Três visuais (The Sims 3, claro e escuro), tamanho ajustável e atalhos configuráveis.
-- Desligue nas configurações o que não quiser (Prefeitura, boatos, ligações, loteria, Sinder, escola…).
-- Inglês e português, com arquivos de idioma que qualquer um pode traduzir.
+### Vida dos sims e passatempos
+
+- Desejos e medos, fases da vida, traumas, saúde, consciência, apelidos e humores novos.
+- Desafios, modo foto, loteria, termômetro da festa e planta de referência para construir.
+- **Álbum de figurinhas**, com gente famosa da série para colar e trocar.
+
+![Álbum de figurinhas](docs/figurinhas.png)
+
+### Uma barra nova para o jogo
+
+**A rua** troca a barra de baixo do jogo por uma rua de verdade, com a sua casa, a prefeitura, o banco e as lojas. Prefere a de sempre? Volte a ela em **Configurações › Aparência**.
+
+![A rua](docs/rua.png)
+
+### Atualização pelo próprio jogo
+
+Quando sai versão nova, o jogo avisa. Em **Manual › Encomendas** você manda entregar, continua jogando, e a troca acontece quando você fecha o jogo. Nada é baixado sem o seu clique, os arquivos são conferidos antes de entrar e a versão anterior fica guardada, caso você queira voltar.
+
+![Encomendas](docs/encomendas.png)
+
+### E mais
+
+- **Manual do Town**, dentro do painel, com um folheto para cada função.
+- O celular do seu sim, com aplicativos e uma versão rápida de cada tela.
+- Tamanho ajustável, atalhos configuráveis e visuais claro e escuro.
+- Quase toda função pode ser desligada separadamente.
+- Português e inglês, com arquivos de idioma que qualquer um pode traduzir.
+
+O mod está em desenvolvimento, e algumas funções ainda estão em teste.
 
 ## Como funciona
 
@@ -128,21 +156,6 @@ Duas partes, instaladas juntas:
   - **O StoryProgression do NRaas** (mod opcional): a cidade se movimenta mais e de mais jeitos, e há mais para contar.
   - Com a progressão desligada, o mod continua registrando o que acontece com a sua família e com os sims com quem ela convive.
 
-## Instalando com o launcher (o jeito mais fácil)
-
-![Launcher](docs/launcher.png)
-
-1. Baixe o `TownStoriesLauncher.exe` na [versão mais nova](https://github.com/Jindevils/TownChronicles/releases/latest).
-2. Feche o jogo e abra o launcher. Ele acha o jogo sozinho (Steam 1.67 e EA App 1.69; se você tem os dois, instala nos dois de uma vez) e confere a versão, o carregador de ASI e cópias antigas do mod.
-3. Clique em **Instalar**. As atualizações usam o mesmo botão.
-
-- Antes de trocar qualquer coisa ele guarda uma cópia dos arquivos atuais e confere cada arquivo baixado (SHA-256); se algo falhar, volta tudo como estava. Em **Opções** há "voltar à versão anterior" e "desinstalar". Seus saves nunca são tocados.
-- Cópias antigas (`TownChronicles.*`, `SimTracker.*`) vão para a cópia de segurança e saem, para o mod nunca carregar duas vezes.
-- A aba **Expansões** mostra quais das suas expansões trazem algo para o mod.
-- Ele só baixa os arquivos do mod desta página (e as logos das expansões do site da EA); nada do seu computador é enviado.
-- O launcher é novo e ainda não tem assinatura digital, então o SmartScreen do Windows ou o antivírus podem avisar. Você também pode instalar à mão (abaixo).
-- O carregador de ASI de 32 bits continua necessário (próxima seção); o launcher avisa se faltar.
-
 ## Instalando o carregador de ASI
 
 O jogo não lê arquivos `.asi` sozinho: precisa de uma DLL pequena na pasta do jogo, o **carregador de ASI** (ASI loader). Use o **Ultimate ASI Loader**, do ThirteenAG.
@@ -158,9 +171,9 @@ O jogo não lê arquivos `.asi` sozinho: precisa de uma DLL pequena na pasta do 
 - Para conferir um carregador que você já tem: botão direito na DLL → Propriedades → Detalhes. O nome do produto deve dizer `Ultimate-ASI-Loader-Win32`.
 - Se a `Game\Bin` já tem um `d3d9.dll` de outro programa (por exemplo o NVIDIA RTX Remix), não dê ao carregador o nome `d3d9.dll`; `wininet.dll` evita esse choque.
 
-## Instalando o mod à mão
+## Instalando o mod
 
-Baixe o `TownStories.package` e o `TownStories.asi` na [versão mais nova](https://github.com/Jindevils/TownChronicles/releases/latest).
+Baixe o `TownStories.package` e o `TownStories.asi` na [versão mais nova](https://github.com/Jindevils/TownStories/releases/latest).
 
 1. Feche o jogo.
 2. Confira se a pasta Mods está preparada para mods de script (`Resource.cfg` em `Documentos\Electronic Arts\The Sims 3\Mods`).
@@ -177,4 +190,4 @@ Para remover: feche o jogo e apague o `.package` e o `.asi`. O save continua fun
 
 ---
 
-<sub>As imagens usam dados de exemplo da prévia do painel. The Sims 3 é marca registrada da Electronic Arts; este é um mod não oficial, feito por fã.</sub>
+<sub>As imagens usam moradores de exemplo. The Sims 3 é marca registrada da Electronic Arts; este é um mod não oficial, feito por fã.</sub>

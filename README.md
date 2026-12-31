@@ -13,97 +13,123 @@
   🇺🇸 <b>English</b> · 🇧🇷 <a href="README.pt-BR.md">Português</a>
 </p>
 
-> **Download:** [latest release](https://github.com/Jindevils/TownChronicles/releases/latest) (version 0.38.1): the launcher, or the two files for manual install.
-> Formerly called **Town Chronicles** and, before that, **Sim Tracker**.
+> **Download:** [latest release](https://github.com/Jindevils/TownStories/releases/latest) (two files: `TownStories.package` and `TownStories.asi`).
+> Already have the mod? From 0.43.341 on, the game itself tells you when a new version is out and swaps the files for you.
 
 ## What it is
 
-Your town lives on its own: Sims date, marry, move, change jobs, have kids and pass away while you are busy elsewhere. **Town Stories** records all of it with the in-game date and time and shows it in its own panel, styled after the Sims 3 interface and framed like your Sim's smartphone. It works with whatever moves your town: the game's own story progression (the "Story Progression" option in the game settings) or the NRaas StoryProgression mod. It opens with a keyboard shortcut, without leaving the game, and also adds a few new things to do in town: a mayor and elections, rumors, a dating app, skill classes and the lottery.
+Your town lives on its own: Sims date, marry, move, change jobs, have kids and pass away while you are busy with another family. **Town Stories** writes it all down with the in-game date and time and tells you about it in its own panel, styled after The Sims 3.
 
-![Town news](docs/en/cidade.png)
+It also stirs the town up: there is an elected mayor, an overdue power bill, buses with drivers, neighbors with opinions, rumors on the loose and an egg truck nobody can ignore. Whatever you don't like, you can turn off.
+
+![The town](docs/en/cidade.png)
 
 ## Features
 
-**Town news**
-- Pick which Sims to follow, from any household in town, or follow a whole household.
-- Every in-game hour the mod checks what changed and turns it into story cards: dating, engagements, weddings, breakups, love triangles, pregnancies, births (including a baby outside the marriage), adoptions, jobs, promotions, firings (with the reason), retirement, moving, travel, aging, deaths (with the cause), maxed skills, skill challenges, new traits, fulfilled lifetime wishes, best friends and enemies.
-- Two columns side by side: your tracked Sims and the whole town. Related events are merged (the couple who got married, the baby's parents, the family that moved), and every event type has several phrasings so the feed never feels repetitive.
-- Filters by event type, period, life stage and group; reminders ("tell me when Agatha's family has a baby"); story missions you set for a Sim; heirs suggested when a tracked Sim dies.
-- The open panel refreshes live when something happens.
+### News and people
 
-**Town newspaper**
+**News:** choose who to follow, from any household, and get a card for every romance, wedding, breakup, baby, promotion, firing, move or farewell. Your tracked Sims on one side, the whole town on the other.
 
-A daily gazette with the headline of the day, the town's highlights and an obituaries section, written only from what really happened.
+![News](docs/en/noticias.png)
+
+**Town newspaper:** the same news, with a headline, highlights and obituaries. It only prints what really happened. The classifieds, with job openings, are one tab away.
 
 ![Town newspaper](docs/en/jornal.png)
 
-**My family**
-- The household you are playing, with each Sim's profile: life stage, job, address, bio, traits, likes, zodiac sign and the people who matter to them.
-- **Secrets:** traits and likes stay hidden until your household discovers them in game.
-- A memory album (the big moments of the Sim and their family, with the game's moodlet frames), a diary you write yourself, love life, missions, a piggy bank with where the money went, a skill journal with the game's own skill challenges, and achievements.
-- Click an address or **Go to** and the game camera flies to the house or the Sim.
-
-![My family](docs/en/minha-familia.png)
-
-**Residents**
-
-A welcome sign with the town's numbers, the families as houses on a map, this week's top stories and Sims worth following. Search, filters, favorites and any resident's full profile and family tree.
+**Residents and My family:** every Sim's profile, the family tree, traits that only show up once you discover them, love life, missions, achievements, a diary and an album with a lifetime of memories.
 
 ![Residents](docs/en/moradores.png)
 
-**City Hall** 🏛️
-
-The town gets a mayor. Residents in the political career run for office with campaign promises; everyone votes based on friendships, traits and the promises; your family votes by phone, by mail or right in the panel.
-- Decrees and laws with real effects in game (taxes, weekend festival, curfew, baby bonus, minimum wage, clinic, fitness…), plus referendums.
-- Approval rating, petitions and impeachment, scandals, a city treasury, crises (strikes, potholes, a heatwave, a pile of garbage all over the park) and residents knocking on the mayor's door with requests.
-- If someone in your family becomes mayor, you sit at the desk: sign or veto laws, answer requests, handle crises, defend yourself from a petition.
-
-![City Hall](docs/en/prefeitura.png)
-![Campaign](docs/en/campanha.png)
-
-**Gossip & rumors**
-
-Spread a rumor (true or false) about someone in town and see whether it sticks, flops or blows up in your face. Pay to bury a scandal, get a phone call when someone spreads one about your family, and confront them. The game's own gossip shows up too.
+**Gossip:** spread a rumor, true or not, and see whether it sticks or comes back to you. You can pay to bury it, confront people and even end up in court.
 
 ![Gossip](docs/en/fofocas.png)
 
-**Sinder** ❤️
-
-A dating app inside the panel: pick a single Sim, choose the traits and likes they want, and swipe through compatible residents and visitors. Profiles may **lie** about traits you haven't discovered yet. Like someone and the two meet; ask them out and they call your Sim.
+**Sinder** ❤️: a dating app with the town's singles. Profiles may lie.
 
 ![Sinder](docs/en/sinder.png)
 
-**Skill school**
+### Home and money
 
-Every skill class in town on one board: book a class and your Sim goes to the building by themselves; repeat classes up to level 5, with a daily discount.
+**Bills:** power, water, trash, internet, TV and phone, each on its own bill. Skip one and it gets cut off.
 
-![Skill school](docs/en/escola.png)
+![Bills](docs/en/contas.png)
 
-**Lottery**
+**Bank:** an account for each Sim, street ATMs, savings, a card and loans (from the bank, a relative or a loan shark).
 
-Buy lottery tickets for your family without going to the store (needs the Into the Future expansion), with the odds of each prize, past results and the town's winners. Residents play too.
+![ATM](docs/en/atm.png)
 
-![Lottery](docs/en/loteria.png)
+**Market and fridge:** shop at the stand or have it delivered, put it all in the fridge and cook with what you have. Food goes bad.
 
-**The phone**
+![Market](docs/en/mercado.png)
+![Fridge](docs/en/geladeira.png)
 
-The panel folds into your Sim's smartphone, in the case they use. It stays tucked at the edge of the screen, slides up when you hover over it and buzzes with the headline when there is news. Inside it there is a quick version of every tab, plus the phone apps: call or text contacts, services, cameras, cases.
+**Renting and property:** rent your home, share a building with an elected manager, buy houses and businesses, and find out what having tenants is like.
+
+![Business](docs/en/negocios.png)
+
+**Guests:** relatives come to stay for a few days. Some of them know when to leave.
+
+![Guest room](docs/en/hospedes.png)
+
+### The town
+
+**City Hall** 🏛️: elections with campaigns, debates and votes; decrees and laws with real effects in game; a treasury, crises and petitions. Someone in your family can become mayor and find out the hard part comes after.
+
+![City Hall](docs/en/prefeitura.png)
+
+**Neighborhoods:** every street has its class, rules the residents vote on and neighbors to win over.
+
+![Our street](docs/en/bairro.png)
+
+**On the street:** buses with lines, stops and passengers; traffic that gives way; planes in the sky; a garbage truck; crime and police; ambulances; busier nights; encounters on the sidewalk; the egg truck; and neighbors who wake up with a plan.
+
+**Minimap:** streets, bus stops, places and people you know. Click a place and choose how to get there.
+
+**Classes:** every course in town on one board. Enroll, and your Sim walks to the building by themselves.
+
+![Classes](docs/en/escola.png)
+
+### New jobs
+
+**Hop Sim:** the town's ride app. Call a ride, or take the wheel and make a living out of it.
 
 <p align="center">
-  <img src="docs/en/celular.png" width="280" alt="Phone">
+  <img src="docs/en/simbora.png" width="280" alt="Hop Sim">
 </p>
 
-**The bar at the top of the screen**
+**House cleaner:** take your clients' keys, go to their homes and clean, while yours waits.
 
-A small bar at the top of the game screen, with one bubble per tab. Click one and a quick version of that tab opens right below it, without opening the panel window; the logo opens the full panel. Keep it full, shrink it to just the logo and the news count, or turn it off, and hide the phone if you'd rather use only the bar.
+![House cleaner](docs/en/diarista.png)
 
-**And more**
-- Compare two Sims side by side.
-- Export a Sim's story as a short narrative.
-- New moodlets with the game's own icons, and the game's interface sounds.
-- Three looks (Sims 3, light and dark), adjustable size and configurable shortcuts.
-- Turn features you don't want (City Hall, rumors, phone calls, lottery, Sinder, school…) off in the settings.
+### Sim life and pastimes
+
+- Wants and fears, life phases, trauma, health, conscience, nicknames and new moodlets.
+- Challenges, photo mode, lottery, party meter and floor plan references for building.
+- **Sticker album**, with famous faces from the series to stick and trade.
+
+![Sticker album](docs/en/figurinhas.png)
+
+### A new bar for the game
+
+**The street** replaces the game's bottom bar with an actual street: your house, City Hall, the bank and the shops. Prefer the usual one? Switch back in **Settings › Appearance**.
+
+![The street](docs/en/rua.png)
+
+### Updates from inside the game
+
+When a new version is out, the game tells you. In **Manual › Deliveries** you ask for the delivery and keep playing; the swap happens when you close the game. Nothing is downloaded without your click, the files are checked before they go in, and the previous version is kept in case you want to go back.
+
+![Deliveries](docs/en/encomendas.png)
+
+### And more
+
+- **Town Manual**, inside the panel, with a leaflet for every feature.
+- Your Sim's phone, with apps and a quick version of every screen.
+- Adjustable size, configurable shortcuts, light and dark looks.
+- Almost every feature can be turned off on its own.
 - English and Portuguese, with language files anyone can translate.
+
+The mod is in development, and some features are still being tested.
 
 ## How it works
 
@@ -128,21 +154,6 @@ Two parts, installed together:
   - **NRaas StoryProgression** (optional mod): the town moves more and in more ways, so there is more to tell.
   - With story progression off, the mod still records what happens to your household and to the Sims you interact with.
 
-## Installing with the launcher (easiest)
-
-![Launcher](docs/en/launcher.png)
-
-1. Download `TownStoriesLauncher.exe` from the [latest release](https://github.com/Jindevils/TownChronicles/releases/latest).
-2. Close the game and open the launcher. It finds the game by itself (Steam 1.67 and EA App 1.69; if you have both, it installs on both at once) and checks the version, the ASI loader and old copies of the mod.
-3. Click **Install**. Updates use the same button.
-
-- Before replacing anything it keeps a backup of the current files and checks every download (SHA-256); if something fails, it puts everything back. **Options** has "go back to the previous version" and "uninstall". Your saves are never touched.
-- Old copies (`TownChronicles.*`, `SimTracker.*`) are moved to the backup and removed, so the mod is never loaded twice.
-- The **Expansions** tab shows which of your expansions add something to the mod.
-- It only downloads the mod files from this page (and the expansion logos from EA's site); nothing from your computer is sent.
-- The launcher is new and not signed yet, so Windows SmartScreen or your antivirus may warn about it. You can also install by hand (below).
-- You still need the 32-bit ASI loader (next section); the launcher tells you if it is missing.
-
 ## Installing the ASI loader
 
 `.asi` files are not read by the game itself: they need a small helper DLL in the game folder, the **ASI loader**. Use **Ultimate ASI Loader** by ThirteenAG.
@@ -158,9 +169,9 @@ Two parts, installed together:
 - To check a loader you already have: right-click the DLL → Properties → Details. The product name should say `Ultimate-ASI-Loader-Win32`.
 - If `Game\Bin` already has a `d3d9.dll` from another program (for example NVIDIA RTX Remix), don't name the loader `d3d9.dll`; `wininet.dll` avoids that clash.
 
-## Installing the mod by hand
+## Installing the mod
 
-Download `TownStories.package` and `TownStories.asi` from the [latest release](https://github.com/Jindevils/TownChronicles/releases/latest).
+Download `TownStories.package` and `TownStories.asi` from the [latest release](https://github.com/Jindevils/TownStories/releases/latest).
 
 1. Close the game.
 2. Make sure your Mods folder is set up for script mods (`Resource.cfg` in `Documents\Electronic Arts\The Sims 3\Mods`).
@@ -177,4 +188,4 @@ To uninstall: close the game and delete the `.package` and the `.asi`. Your save
 
 ---
 
-<sub>Screenshots use sample data from the panel preview. The Sims 3 is a trademark of Electronic Arts; this is an unofficial fan-made mod.</sub>
+<sub>Screenshots use sample residents, so some names are in Portuguese. The Sims 3 is a trademark of Electronic Arts; this is an unofficial fan-made mod.</sub>
