@@ -127,7 +127,7 @@ Quando sai versão nova, o jogo avisa. Em **Manual › Encomendas** você vê o 
 - O celular do seu sim, com aplicativos e uma versão rápida de cada tela.
 - Tamanho ajustável, atalhos configuráveis e visuais claro e escuro.
 - Quase toda função pode ser desligada separadamente.
-- Português e inglês, com arquivos de idioma que qualquer um pode traduzir.
+- Português, inglês e espanhol, com arquivos de idioma que qualquer um pode traduzir.
 
 O mod está em desenvolvimento, e algumas funções ainda estão em teste.
 
