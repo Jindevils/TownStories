@@ -14,7 +14,7 @@
 </p>
 
 > **Download:** [latest release](https://github.com/Jindevils/TownStories/releases/latest) (two files: `TownStories.package` and `TownStories.asi`).
-> Already have the mod? From 0.43.341 on, the game itself tells you when a new version is out and swaps the files for you.
+> Already have the mod? The game tells you when a new version is out and opens the page for you to download it. **Before updating, make sure there are no two copies of Town in your `Mods` folder.**
 
 ## What it is
 
@@ -173,7 +173,7 @@ Download `TownStories.package` and `TownStories.asi` from the [latest release](h
 
 1. Close the game.
 2. Make sure your Mods folder is set up for script mods (`Resource.cfg` in `Documents\Electronic Arts\The Sims 3\Mods`).
-3. Put `TownStories.package` in `Documents\Electronic Arts\The Sims 3\Mods\Packages` (any subfolder works). Keep only **one** copy, and delete old `TownChronicles.package` / `SimTracker.package` files.
+3. Put `TownStories.package` in `Documents\Electronic Arts\The Sims 3\Mods\Packages` (any subfolder works). Keep only **one** copy: search your whole `Mods` folder, subfolders included, for `TownStories`. A forgotten old copy shows the wrong interface and gets in the way of updates. The `TownStories_Quadros` folder can stay. Delete old `TownChronicles.package` / `SimTracker.package` files.
 4. Put `TownStories.asi` in `Game\Bin`, next to the ASI loader, and delete an old `TownChronicles.asi` or `SimTracker.asi` there. If you have the game on Steam and on the EA App, put it in both `Game\Bin` folders.
 5. **Always install the two files together.** On the EA App version, the `.package` without its `.asi` can close the game when a save loads.
 6. Load a save and press **Ctrl+Shift+T**.
