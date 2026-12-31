@@ -125,7 +125,7 @@ When a new version is out, the game tells you. In **Manual › Deliveries** you 
 - Your Sim's phone, with apps and a quick version of every screen.
 - Adjustable size, configurable shortcuts, light and dark looks.
 - Almost every feature can be turned off on its own.
-- English and Portuguese, with language files anyone can translate.
+- English, Portuguese and Spanish, with language files anyone can translate.
 
 The mod is in development, and some features are still being tested.
 
