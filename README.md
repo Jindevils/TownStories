@@ -115,11 +115,9 @@ It also stirs the town up: there is an elected mayor, an overdue power bill, bus
 
 ![The street](docs/en/rua.png)
 
-### Updates from inside the game
+### New version notice
 
-When a new version is out, the game tells you. In **Manual › Deliveries** you ask for the delivery and keep playing; the swap happens when you close the game. Nothing is downloaded without your click, the files are checked before they go in, and the previous version is kept in case you want to go back.
-
-![Deliveries](docs/en/encomendas.png)
+When a new version is out, the game tells you. In **Manual › Deliveries** you see what changed and open the page to download it. Then just swap the two files with the game closed.
 
 ### And more
 
