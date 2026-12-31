@@ -176,7 +176,7 @@ Baixe o `TownStories.package` e o `TownStories.asi` na [versão mais nova](https
 1. Feche o jogo.
 2. Confira se a pasta Mods está preparada para mods de script (`Resource.cfg` em `Documentos\Electronic Arts\The Sims 3\Mods`).
 3. Coloque o `TownStories.package` em `Documentos\Electronic Arts\The Sims 3\Mods\Packages` (pode ser em qualquer subpasta). Deixe só **uma** cópia: pesquise na pasta `Mods` inteira, com as subpastas, por `TownStories`. Uma cópia antiga esquecida mostra a interface errada e atrapalha a atualização. A pasta `TownStories_Quadros` pode ficar.
-4. Coloque o `TownStories.asi` em `Game\Bin`, ao lado do carregador de ASI, e apague um `TownChronicles.asi` ou `SimTracker.asi` antigo que estiver lá. Se você tem o jogo na Steam e na EA App, coloque nas duas pastas `Game\Bin`.
+4. Coloque o `TownStories.asi` em `Game\Bin`, ao lado do carregador de ASI. Se você tem o jogo na Steam e na EA App, coloque nas duas pastas `Game\Bin`.
 5. **Instale sempre os dois arquivos juntos.** Na versão EA App, o `.package` sem o `.asi` pode fechar o jogo ao carregar o save.
 6. Carregue um save e aperte **Ctrl+Shift+T**.
 
